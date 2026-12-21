@@ -1,0 +1,10 @@
+{
+  "appId": "com.owlstock.online",
+  "environment": "PROD",
+  "channel": "latest",
+  "schemaVersion": 1,
+  "revision": 1,
+  "releaseId": "prod-1.0.0-14f60a5e158c",
+  "historyPath": "history/prod-1.0.0-14f60a5e158c/manifest.json",
+  "sha256": "87ac7be609e4f04d4f4d857726d57181412bd8babf6992e7d9ec152fcda42221"
+}
