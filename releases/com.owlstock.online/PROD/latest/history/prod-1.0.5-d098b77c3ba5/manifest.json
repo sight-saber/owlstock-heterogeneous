@@ -1,0 +1,433 @@
+{
+  "appId": "com.owlstock.online",
+  "environment": "PROD",
+  "channel": "latest",
+  "schemaVersion": 1,
+  "releaseId": "prod-1.0.5-d098b77c3ba5",
+  "updateType": "app",
+  "appVersion": "1.0.5",
+  "staticVersion": "1.0.4",
+  "bundledStaticVersion": "1.0.4",
+  "minAppVersion": "1.0.0",
+  "minSupportedAppVersion": "1.0.0",
+  "previousVersion": {
+    "releaseId": "prod-1.0.4-cb2d16fc480e",
+    "appVersion": "1.0.4",
+    "staticVersion": "1.0.4"
+  },
+  "rollbackTarget": null,
+  "rollbackReason": null,
+  "mandatory": {
+    "app": false,
+    "static": false
+  },
+  "mandatoryReason": {
+    "app": null,
+    "static": null
+  },
+  "assets": {
+    "app": [
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "path": "app/1.0.5/linux/x64/Owlstock-Online-1.0.5-electron43-linux-x86_64.AppImage",
+        "size": 143116252,
+        "sha512": "JKpkdy3hm2N8jrNhtmix2y/edXWFHApb9kD9RvZ2dZ13banIgwCGdGrNikr1Lk2oYqsDk660e5PaxfKtfHWl7w==",
+        "sha256": "8580eb7d0a4145f89775b8c4ec40521e8bcabe5d1dcef0ede2b703e59283c058",
+        "signature": null,
+        "mimeType": "application/vnd.appimage"
+      },
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "format": "dmg",
+        "path": "app/1.0.5/darwin/arm64/Owlstock-Online-1.0.5-electron43-mac-arm64.dmg",
+        "size": 137564056,
+        "sha512": "YqkY5nJEE/oRc6WzwQ6r644+N5AvoDmxWfOwrlO8aspVeKjN+fMfv92sm0Rspp5RlPTMxLRZ3+BeHFVd77039Q==",
+        "sha256": "fe89b40b10476a3538af943883ca1f0e0079b81849b0a15f2426a56576fa38cc",
+        "signature": null,
+        "mimeType": "application/x-apple-diskimage"
+      },
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "format": "zip",
+        "path": "app/1.0.5/darwin/arm64/Owlstock-Online-1.0.5-electron43-mac-arm64.zip",
+        "size": 133418033,
+        "sha512": "HqxJpUyGZH3ligoUmfut/3iKOmhyMjzxkEOM5dUwhYkemyRntiCeuOrml8JwkGefqyYkwu9h28JhW9+/KEUplg==",
+        "sha256": "cb1e72c470d848bc9e707aec542c6775b6d0e47acb302d71af58bb337787beeb",
+        "signature": null,
+        "mimeType": "application/zip"
+      },
+      {
+        "platform": "darwin",
+        "arch": "x64",
+        "format": "dmg",
+        "path": "app/1.0.5/darwin/x64/Owlstock-Online-1.0.5-electron43-mac-x64.dmg",
+        "size": 144756719,
+        "sha512": "2Jr6FJarHcW0B6JwkwSR3njH+zrJ+pr1rpDOci8SENbrBDZoi925PGPt6dPuuQcFzdCQJgAR1KfW2gX6fV2sBg==",
+        "sha256": "253de8f46325546295b4f610c4d8d738eda2f2f1dc67ccedcdcd5406345f3e33",
+        "signature": null,
+        "mimeType": "application/x-apple-diskimage"
+      },
+      {
+        "platform": "darwin",
+        "arch": "x64",
+        "format": "zip",
+        "path": "app/1.0.5/darwin/x64/Owlstock-Online-1.0.5-electron43-mac-x64.zip",
+        "size": 140624494,
+        "sha512": "52iAVUwc7kVj2m11wBLM7CJKvzDMIqd6jhif1p+qEpFv5QuM/xTuzfp5SsdLNl5hbFWdxsGz0r6kGDwVFNqSmA==",
+        "sha256": "099c4496de95e99c149f442027bc234e71cda15259a8471396db0debdfec8a07",
+        "signature": null,
+        "mimeType": "application/zip"
+      },
+      {
+        "platform": "win32",
+        "arch": "x64",
+        "format": "exe",
+        "path": "app/1.0.5/win32/x64/Owlstock-Online-1.0.5-electron43-win-x64-Setup.exe",
+        "size": 125585861,
+        "sha512": "+olXKmwdwcvRTotIW4myNP5MwCK/8DlYvSGblI4NKR3jMZA3z9IiTZpCaC2D1WprSF6SO8UO40tSjvWeIlkEHA==",
+        "sha256": "3df957a47cb32b348790dba2eba6a538b87834352e8180aadb2dc6ff291c8e15",
+        "signature": null,
+        "mimeType": "application/vnd.microsoft.portable-executable"
+      }
+    ],
+    "static": null,
+    "update": [
+      {
+        "path": "updates/1.0.5/latest-linux.yml",
+        "size": 430,
+        "sha512": "K92dGIn8DGiL2SwzTtWUiaOvY4sPbt6m7yOq41RevwJuEg3Geewe3wrx2N+981OVVUl8LcUv9fKCnnKkYEKFMg==",
+        "sha256": "46fc9176fc6b6336836582e8e3f93c1f35a3733d6d160aaf4bb1949d176c05e4",
+        "signature": null,
+        "mimeType": "application/yaml"
+      },
+      {
+        "path": "updates/1.0.5/latest-mac.yml",
+        "size": 612,
+        "sha512": "TyF7i9Afps4RjRKl8hty97sbYsE77e52CFLF3Vbg0ov+daozh/ZTL7d/mFVV6euv96UX2cFFk4jvGY9/u+U3Qw==",
+        "sha256": "2455185fd6ad55445cd7fcb5be917733dd52e46cbda9d1cf373814cbb6a4adf0",
+        "signature": null,
+        "mimeType": "application/yaml"
+      },
+      {
+        "path": "updates/1.0.5/latest.yml",
+        "size": 397,
+        "sha512": "syhRNxcQRHa2tdoJt2vsZ+vVv2p2sdJKYghtv5Lnya7ZvvdvvfAnXnTUDA++62v0AIj3JqRQEMhfibC+fXicpQ==",
+        "sha256": "cadc4f34b140e13b84ef413dc7a324f130fc639df0548ac772bfbd89b63e8e3a",
+        "signature": null,
+        "mimeType": "application/yaml"
+      },
+      {
+        "path": "updates/1.0.5/Owlstock-Online-1.0.5-electron43-mac-arm64.zip.blockmap",
+        "size": 139610,
+        "sha512": "7QD/OselMBHzXe7VA3F3mTVAl9aewKXwYHjTcrAWRY0XpjPUI2p1X6zeUahgG1K/Jux0GsmM2xFs7Y1Cv3xRvw==",
+        "sha256": "afb957f1ae1d8eb0590bae32d05f2b57dd526939f84fba902f9aa26bc4689c6c",
+        "signature": null,
+        "mimeType": "application/octet-stream"
+      },
+      {
+        "path": "updates/1.0.5/Owlstock-Online-1.0.5-electron43-mac-x64.zip.blockmap",
+        "size": 148562,
+        "sha512": "/McEp3kySz7vN01EtpIuTUYbqlD3R93l43z6tLVJhyviDpkpFwtKYXunp4VlUhQ1w3RVFIdjKYj44nzlvJ9/Bg==",
+        "sha256": "34c9362c5f4ceb3a39c8d9493c4946a5d61ec6fc0a08b3d8d8b66ebc82332a10",
+        "signature": null,
+        "mimeType": "application/octet-stream"
+      },
+      {
+        "path": "updates/1.0.5/Owlstock-Online-1.0.5-electron43-win-x64-Setup.exe.blockmap",
+        "size": 132256,
+        "sha512": "A+gTAZYHQKE7pbc08J2o2SSyfoBxlEpPkEZR5M4PNdXc28JRiI2VVt9lNqSQxysgsHzTFinIEfry0Jugbl2ULw==",
+        "sha256": "efe725a5ce0fbe8dfb6ec53530d89a763221dd061fbd533f39e3ad45d3371c0c",
+        "signature": null,
+        "mimeType": "application/octet-stream"
+      },
+      {
+        "path": "updates/1.0.5/release-record.json",
+        "size": 5044,
+        "sha512": "/7JXVvPSQ94aOSEF6NARnKADqrHRqtIWTW5URnH4lcAVnYV2Y5LeYsEc3hF6wo2PBrA+RbejrDwGp3dRGHGdYw==",
+        "sha256": "38fb2e817ac1dc1f87217cc195bd9be4bf8902a685f278cf0f57130768ad17ed",
+        "signature": null,
+        "mimeType": "application/json"
+      },
+      {
+        "path": "updates/1.0.5/SHA256SUMS.txt",
+        "size": 1295,
+        "sha512": "979Zj2NMHAM1h6kYfrN3QtrdVsVfd+q4MGZNPa35s7ukf7tKUfuZuCq6xpb/q3Khz6JjtXvkHUQeNIpGDvFkIg==",
+        "sha256": "0bcfb0c197d2cc89eaf833c753311d6e438ee984eca0c3d28b2623c472b683ab",
+        "signature": null,
+        "mimeType": "text/plain"
+      },
+      {
+        "path": "updates/1.0.5/SHA512SUMS.txt",
+        "size": 2063,
+        "sha512": "dcJbOw8TRXxvusOqa2pW8cQizjuMRckQiMu4+QZwEA70emi04DPhm+I6HNqjWW1joole7puntSPM4O+OAYs9VQ==",
+        "sha256": "0832c99d589f05f3a1f94662db4fa8c1931f4c7d4352c587b29528b9fe9673f0",
+        "signature": null,
+        "mimeType": "text/plain"
+      }
+    ]
+  },
+  "publishedAt": "2026-12-27T09:55:42.000Z",
+  "releaseNotes": "- v1.0.5",
+  "platforms": {
+    "linux": {
+      "x64": {
+        "app": [
+          {
+            "platform": "linux",
+            "arch": "x64",
+            "format": "AppImage",
+            "path": "app/1.0.5/linux/x64/Owlstock-Online-1.0.5-electron43-linux-x86_64.AppImage",
+            "size": 143116252,
+            "sha512": "JKpkdy3hm2N8jrNhtmix2y/edXWFHApb9kD9RvZ2dZ13banIgwCGdGrNikr1Lk2oYqsDk660e5PaxfKtfHWl7w==",
+            "sha256": "8580eb7d0a4145f89775b8c4ec40521e8bcabe5d1dcef0ede2b703e59283c058",
+            "signature": null,
+            "mimeType": "application/vnd.appimage"
+          }
+        ],
+        "update": [
+          {
+            "path": "updates/1.0.5/latest-linux.yml",
+            "size": 430,
+            "sha512": "K92dGIn8DGiL2SwzTtWUiaOvY4sPbt6m7yOq41RevwJuEg3Geewe3wrx2N+981OVVUl8LcUv9fKCnnKkYEKFMg==",
+            "sha256": "46fc9176fc6b6336836582e8e3f93c1f35a3733d6d160aaf4bb1949d176c05e4",
+            "signature": null,
+            "mimeType": "application/yaml"
+          },
+          {
+            "path": "updates/1.0.5/release-record.json",
+            "size": 5044,
+            "sha512": "/7JXVvPSQ94aOSEF6NARnKADqrHRqtIWTW5URnH4lcAVnYV2Y5LeYsEc3hF6wo2PBrA+RbejrDwGp3dRGHGdYw==",
+            "sha256": "38fb2e817ac1dc1f87217cc195bd9be4bf8902a685f278cf0f57130768ad17ed",
+            "signature": null,
+            "mimeType": "application/json"
+          },
+          {
+            "path": "updates/1.0.5/SHA256SUMS.txt",
+            "size": 1295,
+            "sha512": "979Zj2NMHAM1h6kYfrN3QtrdVsVfd+q4MGZNPa35s7ukf7tKUfuZuCq6xpb/q3Khz6JjtXvkHUQeNIpGDvFkIg==",
+            "sha256": "0bcfb0c197d2cc89eaf833c753311d6e438ee984eca0c3d28b2623c472b683ab",
+            "signature": null,
+            "mimeType": "text/plain"
+          },
+          {
+            "path": "updates/1.0.5/SHA512SUMS.txt",
+            "size": 2063,
+            "sha512": "dcJbOw8TRXxvusOqa2pW8cQizjuMRckQiMu4+QZwEA70emi04DPhm+I6HNqjWW1joole7puntSPM4O+OAYs9VQ==",
+            "sha256": "0832c99d589f05f3a1f94662db4fa8c1931f4c7d4352c587b29528b9fe9673f0",
+            "signature": null,
+            "mimeType": "text/plain"
+          }
+        ],
+        "static": null,
+        "patch": null
+      }
+    },
+    "darwin": {
+      "arm64": {
+        "app": [
+          {
+            "platform": "darwin",
+            "arch": "arm64",
+            "format": "dmg",
+            "path": "app/1.0.5/darwin/arm64/Owlstock-Online-1.0.5-electron43-mac-arm64.dmg",
+            "size": 137564056,
+            "sha512": "YqkY5nJEE/oRc6WzwQ6r644+N5AvoDmxWfOwrlO8aspVeKjN+fMfv92sm0Rspp5RlPTMxLRZ3+BeHFVd77039Q==",
+            "sha256": "fe89b40b10476a3538af943883ca1f0e0079b81849b0a15f2426a56576fa38cc",
+            "signature": null,
+            "mimeType": "application/x-apple-diskimage"
+          },
+          {
+            "platform": "darwin",
+            "arch": "arm64",
+            "format": "zip",
+            "path": "app/1.0.5/darwin/arm64/Owlstock-Online-1.0.5-electron43-mac-arm64.zip",
+            "size": 133418033,
+            "sha512": "HqxJpUyGZH3ligoUmfut/3iKOmhyMjzxkEOM5dUwhYkemyRntiCeuOrml8JwkGefqyYkwu9h28JhW9+/KEUplg==",
+            "sha256": "cb1e72c470d848bc9e707aec542c6775b6d0e47acb302d71af58bb337787beeb",
+            "signature": null,
+            "mimeType": "application/zip"
+          }
+        ],
+        "update": [
+          {
+            "path": "updates/1.0.5/latest-mac.yml",
+            "size": 612,
+            "sha512": "TyF7i9Afps4RjRKl8hty97sbYsE77e52CFLF3Vbg0ov+daozh/ZTL7d/mFVV6euv96UX2cFFk4jvGY9/u+U3Qw==",
+            "sha256": "2455185fd6ad55445cd7fcb5be917733dd52e46cbda9d1cf373814cbb6a4adf0",
+            "signature": null,
+            "mimeType": "application/yaml"
+          },
+          {
+            "path": "updates/1.0.5/Owlstock-Online-1.0.5-electron43-mac-arm64.zip.blockmap",
+            "size": 139610,
+            "sha512": "7QD/OselMBHzXe7VA3F3mTVAl9aewKXwYHjTcrAWRY0XpjPUI2p1X6zeUahgG1K/Jux0GsmM2xFs7Y1Cv3xRvw==",
+            "sha256": "afb957f1ae1d8eb0590bae32d05f2b57dd526939f84fba902f9aa26bc4689c6c",
+            "signature": null,
+            "mimeType": "application/octet-stream"
+          },
+          {
+            "path": "updates/1.0.5/release-record.json",
+            "size": 5044,
+            "sha512": "/7JXVvPSQ94aOSEF6NARnKADqrHRqtIWTW5URnH4lcAVnYV2Y5LeYsEc3hF6wo2PBrA+RbejrDwGp3dRGHGdYw==",
+            "sha256": "38fb2e817ac1dc1f87217cc195bd9be4bf8902a685f278cf0f57130768ad17ed",
+            "signature": null,
+            "mimeType": "application/json"
+          },
+          {
+            "path": "updates/1.0.5/SHA256SUMS.txt",
+            "size": 1295,
+            "sha512": "979Zj2NMHAM1h6kYfrN3QtrdVsVfd+q4MGZNPa35s7ukf7tKUfuZuCq6xpb/q3Khz6JjtXvkHUQeNIpGDvFkIg==",
+            "sha256": "0bcfb0c197d2cc89eaf833c753311d6e438ee984eca0c3d28b2623c472b683ab",
+            "signature": null,
+            "mimeType": "text/plain"
+          },
+          {
+            "path": "updates/1.0.5/SHA512SUMS.txt",
+            "size": 2063,
+            "sha512": "dcJbOw8TRXxvusOqa2pW8cQizjuMRckQiMu4+QZwEA70emi04DPhm+I6HNqjWW1joole7puntSPM4O+OAYs9VQ==",
+            "sha256": "0832c99d589f05f3a1f94662db4fa8c1931f4c7d4352c587b29528b9fe9673f0",
+            "signature": null,
+            "mimeType": "text/plain"
+          }
+        ],
+        "static": null,
+        "patch": null
+      },
+      "x64": {
+        "app": [
+          {
+            "platform": "darwin",
+            "arch": "x64",
+            "format": "dmg",
+            "path": "app/1.0.5/darwin/x64/Owlstock-Online-1.0.5-electron43-mac-x64.dmg",
+            "size": 144756719,
+            "sha512": "2Jr6FJarHcW0B6JwkwSR3njH+zrJ+pr1rpDOci8SENbrBDZoi925PGPt6dPuuQcFzdCQJgAR1KfW2gX6fV2sBg==",
+            "sha256": "253de8f46325546295b4f610c4d8d738eda2f2f1dc67ccedcdcd5406345f3e33",
+            "signature": null,
+            "mimeType": "application/x-apple-diskimage"
+          },
+          {
+            "platform": "darwin",
+            "arch": "x64",
+            "format": "zip",
+            "path": "app/1.0.5/darwin/x64/Owlstock-Online-1.0.5-electron43-mac-x64.zip",
+            "size": 140624494,
+            "sha512": "52iAVUwc7kVj2m11wBLM7CJKvzDMIqd6jhif1p+qEpFv5QuM/xTuzfp5SsdLNl5hbFWdxsGz0r6kGDwVFNqSmA==",
+            "sha256": "099c4496de95e99c149f442027bc234e71cda15259a8471396db0debdfec8a07",
+            "signature": null,
+            "mimeType": "application/zip"
+          }
+        ],
+        "update": [
+          {
+            "path": "updates/1.0.5/latest-mac.yml",
+            "size": 612,
+            "sha512": "TyF7i9Afps4RjRKl8hty97sbYsE77e52CFLF3Vbg0ov+daozh/ZTL7d/mFVV6euv96UX2cFFk4jvGY9/u+U3Qw==",
+            "sha256": "2455185fd6ad55445cd7fcb5be917733dd52e46cbda9d1cf373814cbb6a4adf0",
+            "signature": null,
+            "mimeType": "application/yaml"
+          },
+          {
+            "path": "updates/1.0.5/Owlstock-Online-1.0.5-electron43-mac-x64.zip.blockmap",
+            "size": 148562,
+            "sha512": "/McEp3kySz7vN01EtpIuTUYbqlD3R93l43z6tLVJhyviDpkpFwtKYXunp4VlUhQ1w3RVFIdjKYj44nzlvJ9/Bg==",
+            "sha256": "34c9362c5f4ceb3a39c8d9493c4946a5d61ec6fc0a08b3d8d8b66ebc82332a10",
+            "signature": null,
+            "mimeType": "application/octet-stream"
+          },
+          {
+            "path": "updates/1.0.5/release-record.json",
+            "size": 5044,
+            "sha512": "/7JXVvPSQ94aOSEF6NARnKADqrHRqtIWTW5URnH4lcAVnYV2Y5LeYsEc3hF6wo2PBrA+RbejrDwGp3dRGHGdYw==",
+            "sha256": "38fb2e817ac1dc1f87217cc195bd9be4bf8902a685f278cf0f57130768ad17ed",
+            "signature": null,
+            "mimeType": "application/json"
+          },
+          {
+            "path": "updates/1.0.5/SHA256SUMS.txt",
+            "size": 1295,
+            "sha512": "979Zj2NMHAM1h6kYfrN3QtrdVsVfd+q4MGZNPa35s7ukf7tKUfuZuCq6xpb/q3Khz6JjtXvkHUQeNIpGDvFkIg==",
+            "sha256": "0bcfb0c197d2cc89eaf833c753311d6e438ee984eca0c3d28b2623c472b683ab",
+            "signature": null,
+            "mimeType": "text/plain"
+          },
+          {
+            "path": "updates/1.0.5/SHA512SUMS.txt",
+            "size": 2063,
+            "sha512": "dcJbOw8TRXxvusOqa2pW8cQizjuMRckQiMu4+QZwEA70emi04DPhm+I6HNqjWW1joole7puntSPM4O+OAYs9VQ==",
+            "sha256": "0832c99d589f05f3a1f94662db4fa8c1931f4c7d4352c587b29528b9fe9673f0",
+            "signature": null,
+            "mimeType": "text/plain"
+          }
+        ],
+        "static": null,
+        "patch": null
+      }
+    },
+    "win32": {
+      "x64": {
+        "app": [
+          {
+            "platform": "win32",
+            "arch": "x64",
+            "format": "exe",
+            "path": "app/1.0.5/win32/x64/Owlstock-Online-1.0.5-electron43-win-x64-Setup.exe",
+            "size": 125585861,
+            "sha512": "+olXKmwdwcvRTotIW4myNP5MwCK/8DlYvSGblI4NKR3jMZA3z9IiTZpCaC2D1WprSF6SO8UO40tSjvWeIlkEHA==",
+            "sha256": "3df957a47cb32b348790dba2eba6a538b87834352e8180aadb2dc6ff291c8e15",
+            "signature": null,
+            "mimeType": "application/vnd.microsoft.portable-executable"
+          }
+        ],
+        "update": [
+          {
+            "path": "updates/1.0.5/latest.yml",
+            "size": 397,
+            "sha512": "syhRNxcQRHa2tdoJt2vsZ+vVv2p2sdJKYghtv5Lnya7ZvvdvvfAnXnTUDA++62v0AIj3JqRQEMhfibC+fXicpQ==",
+            "sha256": "cadc4f34b140e13b84ef413dc7a324f130fc639df0548ac772bfbd89b63e8e3a",
+            "signature": null,
+            "mimeType": "application/yaml"
+          },
+          {
+            "path": "updates/1.0.5/Owlstock-Online-1.0.5-electron43-win-x64-Setup.exe.blockmap",
+            "size": 132256,
+            "sha512": "A+gTAZYHQKE7pbc08J2o2SSyfoBxlEpPkEZR5M4PNdXc28JRiI2VVt9lNqSQxysgsHzTFinIEfry0Jugbl2ULw==",
+            "sha256": "efe725a5ce0fbe8dfb6ec53530d89a763221dd061fbd533f39e3ad45d3371c0c",
+            "signature": null,
+            "mimeType": "application/octet-stream"
+          },
+          {
+            "path": "updates/1.0.5/release-record.json",
+            "size": 5044,
+            "sha512": "/7JXVvPSQ94aOSEF6NARnKADqrHRqtIWTW5URnH4lcAVnYV2Y5LeYsEc3hF6wo2PBrA+RbejrDwGp3dRGHGdYw==",
+            "sha256": "38fb2e817ac1dc1f87217cc195bd9be4bf8902a685f278cf0f57130768ad17ed",
+            "signature": null,
+            "mimeType": "application/json"
+          },
+          {
+            "path": "updates/1.0.5/SHA256SUMS.txt",
+            "size": 1295,
+            "sha512": "979Zj2NMHAM1h6kYfrN3QtrdVsVfd+q4MGZNPa35s7ukf7tKUfuZuCq6xpb/q3Khz6JjtXvkHUQeNIpGDvFkIg==",
+            "sha256": "0bcfb0c197d2cc89eaf833c753311d6e438ee984eca0c3d28b2623c472b683ab",
+            "signature": null,
+            "mimeType": "text/plain"
+          },
+          {
+            "path": "updates/1.0.5/SHA512SUMS.txt",
+            "size": 2063,
+            "sha512": "dcJbOw8TRXxvusOqa2pW8cQizjuMRckQiMu4+QZwEA70emi04DPhm+I6HNqjWW1joole7puntSPM4O+OAYs9VQ==",
+            "sha256": "0832c99d589f05f3a1f94662db4fa8c1931f4c7d4352c587b29528b9fe9673f0",
+            "signature": null,
+            "mimeType": "text/plain"
+          }
+        ],
+        "static": null,
+        "patch": null
+      }
+    }
+  }
+}
