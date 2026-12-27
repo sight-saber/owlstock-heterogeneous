@@ -3,8 +3,8 @@
   "environment": "PROD",
   "channel": "latest",
   "schemaVersion": 1,
-  "revision": 4,
-  "releaseId": "prod-1.0.4-cb2d16fc480e",
-  "historyPath": "history/prod-1.0.4-cb2d16fc480e/manifest.json",
-  "sha256": "8eb46e360750411a5234febaab2a690a88012b37b8b4bd78cbeb558ce64b4515"
+  "revision": 5,
+  "releaseId": "prod-1.0.5-d098b77c3ba5",
+  "historyPath": "history/prod-1.0.5-d098b77c3ba5/manifest.json",
+  "sha256": "e2f00e662f0893d5cadaeee98a582d0f4edc7fa04f1347b3aa259539ed98784a"
 }
